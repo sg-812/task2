@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dark_grey: #616161;
+    --light_grey: #f1f1f1;
+    --font: "Raleway", sans-serif;
+}
+
+body {
+    background-color: var(--light_grey);
+    font-family: var(--font);
+    font-size: 15px;
+}
+
+/* ---------------common element--------------- */
+ul {
+    list-style: none;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* a:hover{
+    font-weight: 700;
+} */
+img {
+    max-width: 100%;
+}
+
+h1 {
+    font-size: 64px;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 400;
+}
+
+h4 {}
+
+p {
+    font-size: 15px;
+}
+
+/* ---------------common class--------------- */
+.container {
+    max-width: 1560px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.btn {
+    padding: 15px 20px;
+    font-size: 18px;
+}
+
+.btn_grey {
+    background-color: rgb(163, 163, 163);
+    color: black;
+}
+
+.section_padding {
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+
+.section_padding_small {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.col {
+    padding: 0 15px;
+    /* border:1px solid blue; */
+}
+
+/* 2 parts */
+.col-50 {
+    width: 50%;
+}
+
+/* 3 parts */
+.col-33 {
+    width: 33.33%;
+}
+
+/* 4 parts */
+.col-25 {
+    width: 25%;
+}
+
+
+/* navbar */
+.navbar {
+    background-color: white;
+    box-shadow: 0 2px 10px rgb(163, 163, 163);
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar_brand a {
+    color: black;
+    letter-spacing: 4px;
+    padding: 16px;
+}
+
+.navlinks {
+    display: flex;
+}
+
+.navlinks li a {
+    padding: 16px;
+    text-transform: uppercase;
+    color: black;
+}
+
+.navlinks li a:hover {
+    font-weight: 700;
+}
+
+/* banner */
+.banner {
+    min-height:100vh;
+    background-image: url("../images/banner.jpg");
+    background-color: rgba(196, 194, 194, 0.7);
+    background-blend-mode: multiply;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 20px;
+    position:relative;
+}
+.banner_content {
+    color: white;
+    position:absolute;
+    top:35%;
+}
+
+.banner_content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.banner_social-icons{
+    position: absolute;
+    bottom:20px;
+}
+.banner_social-icons ul{
+    display:flex;
+}
+.social-icons{
+    color:white;
+}
+
